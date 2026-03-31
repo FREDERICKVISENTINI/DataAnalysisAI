@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  --color-surface: #080809;
+  --color-panel: #0f1012;
+  --color-input: #121316;
+  --color-line: #26262c;
+  --color-line-soft: #1c1c22;
+  --color-fg: #b4b4bc;
+  --color-fg-dim: #6e6e78;
+  --color-fg-bright: #d8d8de;
+  --color-accent: #6d9b83;
+  --color-accent-blue: #6b8fa3;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-fg);
+  background: var(--color-surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent-blue) 32%, transparent);
+}
